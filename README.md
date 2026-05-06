@@ -29,6 +29,8 @@ Social Media
 
 [![My Skills](https://skillicons.dev/icons?i=instagram,)](https://skillicons.dev)
 
+## Contacto
 
+- email: lisandrosorli08@gmail.com
 
 <h1 align="center"> Sic Parvis Magna </h1>
