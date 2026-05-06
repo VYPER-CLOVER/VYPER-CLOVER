@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**VYPER-CLOVER/VYPER-CLOVER** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Datos Personales
+- Apellido y Nombre: Sorli Lisandro
+- Curso: 6°3
+- Grupo de Taller: 6.8
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Lenguajes
+
+FrontEnd
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,)](https://skillicons.dev)
+
+BackEnd
+
+[![My Skills](https://skillicons.dev/icons?i=java,nodejs)](https://skillicons.dev)
+
+Framework
+
+[![My Skills](https://skillicons.dev/icons?i=bootstrap,)](https://skillicons.dev)
+
+Base de Datos
+
+[![My Skills](https://skillicons.dev/icons?i=mysql,)](https://skillicons.dev)
+
+Social Media
+
+[![My Skills](https://skillicons.dev/icons?i=instagram,)](https://skillicons.dev)
+
+
+
+<h1 align="center"> Sic Parvis Magna </h1>
