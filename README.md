@@ -6,20 +6,13 @@
 
 <p align="center">
   Estudiante de Sexto año de programacion de la Escuela de Educacion Secundaria Tecnica N°1 (EESTN°1), Me gusta el anime y el manga. 
-  Me gusta escuchar musica y mis artis favoritos son: José José, Radiohead, queen, Jósean log, System Of A Down, ABBA, Michael Jackson y Franz Ferdinand.
+  Me gusta escuchar musica y mis artistas favoritos son: José José, Radiohead, queen, Jósean log, System Of A Down, ABBA, Michael Jackson y Franz Ferdinand.
   Fanatico ferviente de los dinosaurios y futuro estudiante de La Facultad de Ciencias Exactas y Naturales en la carrera de paleontologia.
 </p>
 
 ---
 
-## Datos Personales
-- Apellido y Nombre: Sorli Lisandro
-- Curso: 6°3
-- Grupo de Taller: 6.8
-
----
-
-## Lenguajes
+## Lenguajes Aprendidos
 
 📕 FrontEnd
 
